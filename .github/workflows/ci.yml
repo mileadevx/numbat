@@ -17,7 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: ubuntu-latest
+          - os: self-hosted
             race: true
           - os: macos-latest
             race: true
